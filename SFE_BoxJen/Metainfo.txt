@@ -1,23 +1,15 @@
-
 Name of Quantlet: SFE_BoxJen
 
-Published in: 	  Statistics of Financial Markets II
+Published in: Statistics of Financial Markets II
 
-Description:      'SFE_BoxJen code introduces the Box-Jenkins Method. First, it
-                  simulates an ARMA process and tests it for a unit root with  
-                  Dickey Fuller Test. Next, the ACF and PACF of the series are   
-                  visually inspected and a function for identifying the best  
-                  ARMA model for a given time series according to the AIC   
-                  criterion is indroduced. Finally, the best model according to 
-                  the above function is being diagnosed.'
+Description: 'Reproduces the Chapter 36 Box-Jenkins example using 5,000 simulated ARMA(2,1) observations. Compares ARMA orders including ARMA(2,0), tests residuals and evaluates forecasts on 500 held-out observations. Python verifies all three transparent figures against the Keynote slide images.'
 
+Keywords: Box-Jenkins, time-series, ARMA, ACF, PACF, estimation, AIC, BIC, Ljung-Box, forecasting
 
-Keywords:         Box-Jenkins, time-series, ARMA, ACF, PACF, estimation, AIC
+Author: Sophie Stadlinger, Karolina Stanczak, Megang Junile
 
-Author:           Sophie Stadlinger, Karolina Stanczak, Megang Junile
+Submitted: 2016/06/17
 
-Submitted:        2016/06/17
+Datafile: series.csv
 
-Output:           'Order of the best ARMA model according to the AIC criterion for
-                  a given time series. Time series plot, ACF and PACF plots of a 
-                  time series and its residuals.'
+Output: 'ts.png, acf_pacf.png, best_resid.png, model comparisons, diagnostics and forecasts'
