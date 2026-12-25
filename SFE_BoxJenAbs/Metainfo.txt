@@ -1,0 +1,15 @@
+Name of Quantlet: SFE_BoxJenAbs
+
+Published in: Statistics of Financial Markets, Chapter 36
+
+Description: "Selects an ARMA model for absolute daily DAX log returns and evaluates 249 one-day forecasts against the training mean, median and previous observation."
+
+Keywords: DAX, time series, Box-Jenkins, ARMA, AIC, BIC, forecasting, Ljung-Box
+
+Author: Wolfgang Karl Härdle
+
+Submitted: 2026/12/25
+
+Datafile: GDAXI.csv
+
+Output: 'DAX_dependence.png, DAX_forecasts.png, DAX_losses.png and numerical diagnostics'
